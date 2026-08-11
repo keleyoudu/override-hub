@@ -354,8 +354,8 @@ rule-providers:
     type: http
   BanAD:
     url: https://anti-ad.net/mihomo.mrs
-    path: ./ruleset/BanAD.list
-    behavior: classical
+    path: ./ruleset/BanAD.mrs
+    behavior: domain
     interval: 86400
     format: mrs
     type: http
