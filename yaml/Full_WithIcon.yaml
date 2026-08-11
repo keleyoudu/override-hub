@@ -353,11 +353,11 @@ rule-providers:
     format: text
     type: http
   BanAD:
-    url: https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/BanAD.list
+    url: https://anti-ad.net/mihomo.mrs
     path: ./ruleset/BanAD.list
     behavior: classical
     interval: 86400
-    format: text
+    format: mrs
     type: http
   BanProgramAD:
     url: https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/BanProgramAD.list
