@@ -70,7 +70,6 @@ proxy-groups:
     proxies:
       - 节点选择
       - 自动选择
-      - 奈飞节点
       - 狮城节点
       - 香港节点
       - 台湾节点
@@ -297,11 +296,6 @@ proxy-groups:
     type: url-test
     interval: 300
     tolerance: 50
-  - name: 奈飞节点
-    icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Netflix.png
-    include-all: true
-    filter: (?i)NF|奈飞|解锁|Netflix|NETFLIX|Media
-    type: select
   - name: GLOBAL
     icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Global.png
     include-all: true
@@ -335,7 +329,6 @@ proxy-groups:
       - 台湾节点
       - 狮城节点
       - 韩国节点
-      - 奈飞节点
 
 rule-providers:
   LocalAreaNetwork:
