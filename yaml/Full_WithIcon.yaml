@@ -555,7 +555,14 @@ rule-providers:
     interval: 86400
     format: text
     type: http
-
+  Pt:
+    url: https://xget.19910222.xyz/gh/blackmatrix7/ios_rule_script/raw/refs/heads/master/rule/Clash/PrivateTracker/PrivateTracker.list
+    path: ./ruleset/PrivateTracker.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+    
 rules:
   - "RULE-SET,LocalAreaNetwork,全球直连"
   - "RULE-SET,UnBan,全球直连"
