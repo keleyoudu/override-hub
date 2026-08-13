@@ -564,6 +564,9 @@ rule-providers:
     type: http
     
 rules:
+  - "DOMAIN-KEYWORD,cursor,全球直连"
+  - "DOMAIN-KEYWORD,clrenhc,全球直连"
+  - "DOMAIN-KEYWORD,19910222,全球直连"
   - "RULE-SET,LocalAreaNetwork,全球直连"
   - "RULE-SET,UnBan,全球直连"
   - "RULE-SET,BanAD,广告拦截"
