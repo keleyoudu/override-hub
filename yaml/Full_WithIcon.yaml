@@ -22,6 +22,11 @@ proxy-groups:
     include-all: true
     interval: 300
     tolerance: 50
+  - name: spotify
+    icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Spotify.png
+    type:select
+    proxies:
+       - 狮城节点
   - name: 电报消息
     icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Telegram.png
     type: select
@@ -511,11 +516,19 @@ rule-providers:
     interval: 86400
     format: text
     type: http
+  Spotify:
+    url: https://xget.19910222.xyz/gh/blackmatrix7/ios_rule_script/raw/refs/heads/master/rule/Clash/Spotify/Spotify.yaml
+    path: ./ruleset/Spotify.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
     
 rules:
   - "DOMAIN-KEYWORD,cursor,全球直连"
   - "DOMAIN-KEYWORD,clrenhc,全球直连"
   - "DOMAIN-KEYWORD,19910222,全球直连"
+  - "RULE-SET,Spotify,Spotify"
   - "RULE-SET,LocalAreaNetwork,全球直连"
   - "RULE-SET,UnBan,全球直连"
   - "RULE-SET,BanAD,广告拦截"
