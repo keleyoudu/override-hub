@@ -327,7 +327,7 @@ rule-providers:
     format: text
     type: http
   Spotify:
-    url: https://xget.19910222.xyz/gh/blackmatrix7/ios_rule_script/raw/refs/heads/master/rule/Clash/Spotify/Spotify.yaml
+    url: https://xget.19910222.xyz/gh/blackmatrix7/ios_rule_script/raw/refs/heads/master/rule/Clash/Spotify/Spotify.list
     path: ./ruleset/Spotify.list
     behavior: classical
     interval: 86400
@@ -341,8 +341,7 @@ rule-providers:
     format: text
     type: http
   GoogleCN:
-    #url: https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/GoogleCN.list
-    url: https://cdn.jsdelivr.net/gh/zuluion/Clash-Template-Config@master/Filter/Gemini.yaml
+    url: https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/GoogleCN.list
     path: ./ruleset/GoogleCN.list
     behavior: classical
     interval: 86400
